@@ -67,3 +67,8 @@ We use 30% destruction via random nodes, one circular subpath or 3-5 separated s
 - [Greedy Local Search and independent checker](Assignment%208/src)
 
 For TSPA and TSPB we generated 1,000 random-start Greedy Local Search local optima each and measured overlap in undirected tour edges and selected nodes. We compared average overlap with all other samples, overlap with the best sampled tour (excluding itself), and overlap with the independently produced best ILS tour. All 12 Pearson coefficients and plots, complete experiment data, and unit tests are included. Previous assignments are unchanged.
+
+## Assignment 9 - Hybrid evolutionary algorithm
+
+- [Report and pseudocode](Assignment%209/REPORT.md) · [PDF](Assignment%209/Assignment_9_Report.pdf)
+- [Build, tests and reproduction](Assignment%209/README.md) · [120 verified runs](Assignment%209/results/runs.csv)

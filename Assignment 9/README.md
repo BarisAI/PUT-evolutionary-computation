@@ -18,3 +18,5 @@ The full runner overwrites results/runs.csv. It reads the Assignment 6 budgets, 
 Each row contains timing in ms, initial LS call count, best initial score, offspring count, accepted replacements, equal-score rejections, final best score and a zero-based cyclic tour. Total LS calls equal init plus iterations for methods 1 and 2, and init for method 3.
 
 Tests cover admission, duplicate and worse scores, disjoint and identical parents, reversed wraparound blocks, random parents, cardinality, shared edges and cyclic order. The Python checker independently recalculates rounded distances, node costs and closing edges for every result and checks paired starts and budgets. Run with assertions enabled.
+
+See [REPORT.md](REPORT.md) or [the PDF](Assignment_9_Report.pdf). Run `python3 analyze.py` with Matplotlib installed to regenerate the two figures and summary tables from the checked CSV.
